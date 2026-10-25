@@ -1,0 +1,35 @@
+{
+  "name": "gengine (Linux build)",
+  "build": { "dockerfile": "Dockerfile" },
+
+  // Mount the whole parent folder, so build dirs and scripts next to the repo are part of the workspace
+  "workspaceMount": "source=${localWorkspaceFolder}/..,target=/workspaces/project-gengine,type=bind",
+  "workspaceFolder": "/workspaces/project-gengine",
+
+  // Linux build tree in a named volume: much faster than the Windows bind mount,
+  // and it keeps clear of the Visual Studio tree in build-gengine/
+  "mounts": [
+    "source=gengine-build-linux,target=/workspaces/project-gengine/build-linux,type=volume"
+  ],
+
+  "remoteUser": "vscode",
+  "postCreateCommand": "sudo chown vscode:vscode /workspaces/project-gengine/build-linux && git config --global --add safe.directory '*'",
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cmake-tools",
+        "llvm-vs-code-extensions.vscode-clangd"
+      ],
+      "settings": {
+        "cmake.sourceDirectory": "${workspaceFolder}/gengine",
+        "cmake.buildDirectory": "${workspaceFolder}/build-linux",
+        "cmake.generator": "Ninja",
+        "cmake.exportCompileCommandsFile": true,
+        // glew links only GLVND libOpenGL and misses libGLX; clearing this makes it fall back to libGL.so
+        "cmake.configureSettings": { "OPENGL_opengl_LIBRARY": "" },
+        "clangd.arguments": ["--compile-commands-dir=/workspaces/project-gengine/build-linux"]
+      }
+    }
+  }
+}

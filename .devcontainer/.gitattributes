@@ -1,0 +1,2 @@
+# These are read by Linux tools inside the container; CRLF would break the Dockerfile
+* text eol=lf

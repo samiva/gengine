@@ -1,0 +1,35 @@
+name: gengine
+
+services:
+  dev:
+    build: .
+    image: gengine-dev
+    user: vscode
+    working_dir: /workspaces/project-gengine
+    # Long-running so you (or Claude on the host) can `docker compose exec dev ...` into it
+    command: ["bash", "-c", "mkdir -m 700 -p /tmp/xdg && sudo chown vscode:vscode build-linux && git config --global --add safe.directory '*' && exec sleep infinity"]
+    init: true
+    # Show the SDL/OpenGL window on the Windows desktop through WSLg (Docker Desktop, WSL2 backend)
+    environment:
+      DISPLAY: ":0"
+      SDL_VIDEODRIVER: x11
+      XDG_RUNTIME_DIR: /tmp/xdg
+      LD_LIBRARY_PATH: /usr/lib/wsl/lib
+      # d3d12 = GPU through WSL; set GALLIUM_DRIVER=llvmpipe to force software rendering
+      GALLIUM_DRIVER: ${GALLIUM_DRIVER:-d3d12}
+    devices:
+      - /dev/dxg:/dev/dxg
+    volumes:
+      - /run/desktop/mnt/host/wslg/.X11-unix:/tmp/.X11-unix
+      - /usr/lib/wsl:/usr/lib/wsl:ro
+      # The whole parent folder, same as devcontainer.json
+      - ../..:/workspaces/project-gengine
+      # Linux build tree and Claude login/config persist in named volumes
+      - build-linux:/workspaces/project-gengine/build-linux
+      - claude-config:/home/vscode/.claude
+
+volumes:
+  build-linux:
+    name: gengine-build-linux
+  claude-config:
+    name: gengine-claude-config
