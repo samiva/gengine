@@ -360,5 +360,5 @@ CMakeCache.txt
 CMakeFiles/
 **/CMakeFiles/
 
-deps/
+# deps/
 !Res/Models/*.obj
