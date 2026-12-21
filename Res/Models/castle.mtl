@@ -1,0 +1,46 @@
+# Blender 4.0.2 MTL File: 'castle.blend'
+# www.blender.org
+
+newmtl lambert10SG
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/Omistaja/Downloads/ulf7dcf41k3k-Castle/Castle/Ground and Fountain Texture.jpg
+map_Bump C:/Users/Omistaja/Downloads/ulf7dcf41k3k-Castle/Castle/Ground and Fountain Texture Bump.jpg -bm 0.035
+
+newmtl lambert11SG
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/Omistaja/Downloads/ulf7dcf41k3k-Castle/Castle/Towers Doors and Windows Texture.jpg
+map_Bump C:/Users/Omistaja/Downloads/ulf7dcf41k3k-Castle/Castle/Towers Doors and Windows Texture Bump.jpg -bm 0.05
+
+newmtl lambert12SG
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/Omistaja/Downloads/ulf7dcf41k3k-Castle/Castle/Castle Interior Texture.jpg
+map_Bump C:/Users/Omistaja/Downloads/ulf7dcf41k3k-Castle/Castle/Castle Interior Texture Bump.jpg -bm 0.04
+
+newmtl lambert9SG
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/Omistaja/Downloads/ulf7dcf41k3k-Castle/Castle/Castle Exterior Texture.jpg
+map_Bump C:/Users/Omistaja/Downloads/ulf7dcf41k3k-Castle/Castle/Castle Exterior Texture Bump.jpg -bm 0.04
