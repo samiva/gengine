@@ -7,7 +7,7 @@ services:
     user: vscode
     working_dir: /workspaces/project-gengine
     # Long-running so you (or Claude on the host) can `docker compose exec dev ...` into it
-    command: ["bash", "-c", "mkdir -m 700 -p /tmp/xdg && sudo chown vscode:vscode build-linux && git config --global --add safe.directory '*' && exec sleep infinity"]
+    command: ["bash", "-c", "mkdir -m 700 -p /tmp/xdg && sudo chown -R vscode:vscode build-linux && git config --global --add safe.directory '*' && exec sleep infinity"]
     init: true
     # Show the SDL/OpenGL window on the Windows desktop through WSLg (Docker Desktop, WSL2 backend)
     environment:
