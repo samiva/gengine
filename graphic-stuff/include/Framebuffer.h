@@ -2,7 +2,7 @@
 #define __FRAMEBUFFER_h__
 #include "pch.h"
 #include "Base.h"
-#include "glew.h"
+#include <GL/glew.h>
 
 struct FramebufferSpecification {
 	uint32_t width;

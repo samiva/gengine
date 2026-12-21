@@ -1,7 +1,7 @@
 #include "pch.h"
 #include "OpenGLGraphicContext.h"
-#include "SDL.h"
-#include "glew.h"
+#include <SDL3/SDL.h>
+#include <GL/glew.h>
 
 OpenGLGraphicContext::OpenGLGraphicContext(SDL_Window * window)
 	:m_window(window)

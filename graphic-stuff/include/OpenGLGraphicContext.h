@@ -2,7 +2,7 @@
 #define __OPENGLGRAPHICCONTEXT_H__
 #include "pch.h"
 #include "GraphicContext.h"
-#include "SDL.h"
+#include <SDL3/SDL.h>
 class OpenGLGraphicContext : public GraphicContext {
 public:
 

@@ -1,6 +1,7 @@
 #include "pch.h"
 #include "Camera3D.h"
-#include "gtc/matrix_transform.hpp"
+#include <glm/gtc/matrix_transform.hpp>
+
 Camera3D::Camera3D()
 {
 	setProjection(800, 600);

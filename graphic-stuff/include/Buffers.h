@@ -2,7 +2,7 @@
 #define __BUFFERS_H__
 #include "pch.h"
 #include "Base.h"
-#include "glew.h"
+#include <GL/glew.h>
 
 // #TODO: Remove opengl types
 class Layout {

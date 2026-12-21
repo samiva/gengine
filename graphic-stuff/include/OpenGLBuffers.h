@@ -2,7 +2,7 @@
 #define __OPENGLBUFFERS_h__
 #include "pch.h"
 #include "Buffers.h"
-#include "glew.h"
+#include <GL/glew.h>
 
 class OpenGLVertexBuffer : public VertexBuffer  {
 public:

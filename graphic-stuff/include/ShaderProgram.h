@@ -2,9 +2,9 @@
 #define __SHADERPROGRAM_H__
 
 #include "pch.h"
-#include "glew.h"
+#include <GL/glew.h>
 
-#include "glm.hpp"
+#include <glm/glm.hpp>
 
 struct ShaderInfo{
 	std::string path;

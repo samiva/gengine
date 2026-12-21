@@ -1,7 +1,7 @@
 #ifndef __VERTEXARRAY_H__
 #define __VERTEXARRAY_H__
 #include "Base.h"
-#include "glew.h"
+#include <GL/glew.h>
 #include "Buffers.h"
 
 

@@ -3,8 +3,8 @@
 #include "pch.h" 
 #include "ShaderProgram.h"
 #include <map>
-#include "glm.hpp"
-#include "gtc/type_ptr.hpp"
+#include <glm/glm.hpp>
+#include <glm/gtc/type_ptr.hpp>
 
 class Material {
 public:

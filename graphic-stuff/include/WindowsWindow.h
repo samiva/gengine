@@ -3,7 +3,7 @@
 #include "pch.h"
 #include "Base.h"
 #include "Window.h"
-#include "SDL.h"
+#include <SDL3/SDL.h>
 #include "OpenGLGraphicContext.h"
 #include "Event.h"
 

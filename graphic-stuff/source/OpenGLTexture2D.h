@@ -3,7 +3,7 @@
 #include "pch.h"
 #include "Texture.h"
 
-#include "glew.h"
+#include <GL/glew.h>
 
 class OpenGLTexture2D : public Texture2D
 {

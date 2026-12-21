@@ -1,12 +1,12 @@
 #include "pch.h"
-#include "SDL.h"
+#include <SDL3/SDL.h>
 #include "StreamRedirector.h"
-#include "glew.h"
+#include <GL/glew.h>
 #include "VertexArray.h"
 #include "ShaderProgram.h"
-#include "glm.hpp"
-#include "gtc/matrix_transform.hpp"
-#include "gtc/type_ptr.hpp"
+#include <glm/glm.hpp>
+#include <glm/gtc/matrix_transform.hpp>
+#include <glm/gtc/type_ptr.hpp>
 
 #include "WindowsWindow.h"
 
@@ -16,7 +16,7 @@
 #include "Texture.h"
 #include "Framebuffer.h"
 #include "ImageHandler.h"
-#include "SDL_image.h"
+#include <SDL3_image/SDL_image.h>
 #include "Camera3D.h"
 #include "WindowEvent.h"
 #include "Application.h"

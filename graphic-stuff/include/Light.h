@@ -1,6 +1,6 @@
 #ifndef __LIGHT_h__
 #define __LIGHT_h__
-#include "glm.hpp"
+#include <glm/glm.hpp>
 
 // #NOTE: Initial idea nedds to be revised 
 struct Light

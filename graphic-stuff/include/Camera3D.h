@@ -1,7 +1,7 @@
 #ifndef __CAMERA3D_h__
 #define __CAMERA3D_h__
 #include "pch.h"
-#include "glm.hpp"
+#include <glm/glm.hpp>
 
 class Camera3D
 {

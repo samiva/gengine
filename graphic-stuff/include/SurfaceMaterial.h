@@ -1,7 +1,7 @@
 #ifndef __SURFACEMATERIAL_h__
 #define __SURFACEMATERIAL_h__
 #include "Material.h"
-#include "glm.hpp"
+#include <glm/glm.hpp>
 
 class SurfaceMaterial : public Material {
 	public:

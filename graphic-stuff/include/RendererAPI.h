@@ -3,7 +3,7 @@
 #include "pch.h"
 #include "VertexArray.h"
 #include "ShaderProgram.h"
-#include "glm.hpp"
+#include <glm/glm.hpp>
 
 
 // #TODO: Maybe enum class?
