@@ -4,6 +4,11 @@ C++17 OpenGL/SDL3 learning engine (inspired by TheCherno's game engine series). 
 (`graphic-stuff/`), plus vendored deps in `deps/` (SDL, SDL_image, glm are git submodules; glew is an untracked
 release tree). Resources live in `Res/`; their absolute path is baked in at configure time via `path_config.h.in`.
 
+## Rules
+
+- This is a learning project for computer graphics and engine design. Do not edit, create, rename or delete
+  any files unless the user explicitly asks for that specific change. Explain, review and suggest instead.
+
 ## Layout
 
 This repo (`gengine/`) sits inside `C:\dev\project-gengine\`, which is **not** a git repo. Build trees live next to it:
